@@ -33,7 +33,7 @@ after the header there is a list of files, which consists of one file entry for 
 
 (3) **important**: this is the absolute offset **including** the header
 
-## intermediate / addition file information
+## intermediate / additional file information
 
 | type | name | description ||
 | :--: | :--: | :--: | :-: |
